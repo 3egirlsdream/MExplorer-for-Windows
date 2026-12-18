@@ -1,0 +1,4 @@
+[submodule "Mac-Explorer"]
+	path = Mac-Explorer
+	url = https://github.com/3egirlsdream/Mac-Explorer.git
+	branch = main
